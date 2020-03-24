@@ -1,2 +1,3 @@
-"No need for graphics"
+# "No need for graphics"
+
 Include images and assets
