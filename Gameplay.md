@@ -1,5 +1,3 @@
-//Describe the mechanic or rules of the game. For example, what is the result of a player move, what is a legal move, and so on.
-
 The game of battleships requires a player to play within a 10 x 10 grid layout.
 A player has access to the following vessels, and each vessel has a predetermined length. 
 Carrier - 5, 
