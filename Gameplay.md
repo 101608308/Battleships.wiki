@@ -17,23 +17,25 @@ The requirements consist of the following:
 - All 5 vessels need to be placed before the game can take place. 
 
 2. Game play. 
-- A player is either in a shooting turn or a waiting turn. 
-- Shooting turn
-  - Each shot needs be be within the 10 x 10 grid.
-  - Shot needs to take place before the turn can end.  
-  - A time limit can be placed into effect if need be. 
-  - In this case the player needs take a shot before the time ends. 
-  - Once a shot is taken, this player will know if the shot was a hit or miss. 
-- Waiting turn
-  - Waits for the other player to take the shot
-  - Once the shot has been taken, this player will know where the shot has been taken, and whether it was a 
+A player is either in a shooting turn or a waiting turn. 
+To decide which turn a player receives first, a random operation can be performed. 
+Shooting turn
+- Each shot needs be be within the 10 x 10 grid.
+- Shot needs to take place before the turn can end.  
+- A time limit can be placed into effect if need be. 
+- In this case the player needs take a shot before the time ends. 
+- Once a shot is taken, this player will know if the shot was a hit or miss. 
+Waiting turn
+- Waits for the other player to take the shot
+- Once the shot has been taken, this player will know where the shot has been taken, and whether it was a 
     hit or a miss
 
 3. Win/Loss conditions 
-- The game will continue until either one of the players has destroyed all the opponents ships. 
-  - If this occurs the game ends here, and will not continue. 
-- Else the game ends when all the squares have been fired upon. 
+The game will continue until either one of the players has destroyed all the opponents ships. 
+- If this occurs the game ends here, and will not continue. 
+Else the game ends when all the squares have been fired upon. 
 
 
-
-https://en.wikipedia.org/wiki/Battleship_(game)
+References:
+Wikipedia, 2020, Battleship, Wikipedia, viewed 24/03/2020
+<https://en.wikipedia.org/wiki/Battleship_(game)>
