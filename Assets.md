@@ -1,3 +1,4 @@
 # "No need for graphics"
 
-Include images and assets
+Include images and audio files.
+
