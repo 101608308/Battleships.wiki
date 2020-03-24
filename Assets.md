@@ -1,1 +1,2 @@
-Insert Text Here
+"No need for graphics"
+Include images and assets
