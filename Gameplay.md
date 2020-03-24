@@ -6,7 +6,7 @@ Destroyer 3,
 Submarine, 3
 and Patrol Boat -2 .
 
-1. Placement of Vessels 
+1. Placement of Vessels.
 With these 5 ships, the player needs to place each one of them on the 10 x 10 grid. 
 The requirements consist of the following:
 - Vessels need to be completely inside the grid, no part of the vessel can be outside the grid.
