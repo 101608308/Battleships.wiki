@@ -1,5 +1,3 @@
-//Show  the  basic  screens  of  the  game  and  how  a  player  can  get between each. For example, show the intro/splash screen, main menu, options, in-game, high-score, closing credits, etc.
-
 The Battleship(1987) video game based on the puzzle game(previous version) comprises of a various number of screens that help the user transition into different parts of the game. Despite having alternate versions of the game for various consoles, the version implied here is the Atari ST and Amiga Console version. Each of the transition screens including screenshots of gameplay encountered by the user is displayed and described below in this section of the wiki:
 
 **This is the introduction screen when the user loads up the game:**
@@ -30,9 +28,13 @@ The Battleship(1987) video game based on the puzzle game(previous version) compr
 
 **Screen displayed based on whichever player loses all ships first, in this case, player 1 loses:**
 ![](https://www.mobygames.com/images/shots/l/171207-battleship-atari-st-screenshot-all-sunk.png)
-
+**Player 1's game over screen due to the loss in this match:**
 ![](https://www.mobygames.com/images/shots/l/171208-battleship-atari-st-screenshot-game-over.png)
+
+**Screen displayed showing remaining ships in the final, in this case, player 2 wins and leftover ships are shown:**
+
 
 ![](https://www.mobygames.com/images/shots/l/171209-battleship-atari-st-screenshot-here-s-where-they-all-were.png)
 
+**Final end game screen of ships used shown based on whichever player wins**
 ![](https://www.mobygames.com/images/shots/l/171210-battleship-atari-st-screenshot-sunk-ships-miraculously-return.png)
