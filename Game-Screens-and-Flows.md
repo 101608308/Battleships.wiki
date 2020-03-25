@@ -4,20 +4,28 @@ The Battleship(1987) video game based on the puzzle game(previous version) compr
 
 **This is the introduction screen when the user loads up the game:**
 ![](https://www.mobygames.com/images/shots/l/171199-battleship-atari-st-screenshot-loading-screen.png)
+
 **The main menu prompt of the game that includes options to select between various player modes and in-game options:**
 ![](https://www.mobygames.com/images/shots/l/171200-battleship-atari-st-screenshot-main-menu.png)
+
 **Initial stage of the game where the player 1 is able to select their ships' positioning:**
 ![](https://www.mobygames.com/images/shots/l/171201-battleship-atari-st-screenshot-ship-placement.png)
+
 **Screen displaying strategic ship positioning of player 2 after player 1 has completed:** 
 ![](https://www.mobygames.com/images/shots/l/171211-battleship-atari-st-screenshot-diagonal-placement-is-a-way.png)
+
 **In-game screen of shots being fired from player 1's perspective:**
 ![](https://www.mobygames.com/images/shots/l/171202-battleship-atari-st-screenshot-the-first-wave-of-shots-unfolding.png)
+
 **In-game screen displaying the successful and unsuccessful attempts of player 1's attack:**
 ![](https://www.mobygames.com/images/shots/l/171203-battleship-atari-st-screenshot-nothing-hit-this-time.png)
+
 **In-game screen of shots being fired from player 2's perspective:**
 ![](https://www.mobygames.com/images/shots/l/171204-battleship-atari-st-screenshot-player-2-has-some-hit-ships.png)
+
 **In-game screen displaying the successful and unsuccessful attempts of player 2's attack(shows examples of ships taking hits:**
 ![](https://www.mobygames.com/images/shots/l/171206-battleship-atari-st-screenshot-only-2-left-now.png)
+
 **Screen displayed based on whichever player loses all ships first, in this case, player 1 loses:**
 ![](https://www.mobygames.com/images/shots/l/171207-battleship-atari-st-screenshot-all-sunk.png)
 
