@@ -6,6 +6,7 @@ The Battleship(1987) video game based on the puzzle game(previous version) compr
 ![](https://www.mobygames.com/images/shots/l/171199-battleship-atari-st-screenshot-loading-screen.png)
 
 **The main menu prompt of the game that includes options to select between various player modes and in-game options:**
+
 ![](https://www.mobygames.com/images/shots/l/171200-battleship-atari-st-screenshot-main-menu.png)
 
 **Initial stage of the game where the player 1 is able to select their ships' positioning:**
@@ -24,6 +25,7 @@ The Battleship(1987) video game based on the puzzle game(previous version) compr
 ![](https://www.mobygames.com/images/shots/l/171204-battleship-atari-st-screenshot-player-2-has-some-hit-ships.png)
 
 **In-game screen displaying the successful and unsuccessful attempts of player 2's attack(shows examples of ships taking hits:**
+
 ![](https://www.mobygames.com/images/shots/l/171206-battleship-atari-st-screenshot-only-2-left-now.png)
 
 **Screen displayed based on whichever player loses all ships first, in this case, player 1 loses:**
