@@ -9,4 +9,9 @@ Battleships is a video game based on the classic board game. You have to sink th
 * DOS
 * ZX Spectrum
 
+# **Audio and Visual Style:-**
+## Audio Style:- The 1987 version of the game includes:- game start soundeffect, mode selection sound effect, shots fired soundeffect, shot hitting/missing the ship soundeffect, winning/lossing the round soundeffect.
+## Visual Style:- The 1987 version of the game includes visuals of:- the mode selection screen, placing of ships on the board screen, hitting the ships on the board screen, winning/lossing screen.
+
+
 
