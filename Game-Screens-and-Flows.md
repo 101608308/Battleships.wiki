@@ -27,6 +27,7 @@ The Battleship(1987) video game based on the puzzle game(previous version) compr
 ![](https://www.mobygames.com/images/shots/l/171206-battleship-atari-st-screenshot-only-2-left-now.png)
 
 **Screen displayed based on whichever player loses all ships first, in this case, player 1 loses:**
+
 ![](https://www.mobygames.com/images/shots/l/171207-battleship-atari-st-screenshot-all-sunk.png)
 
 **Player 1's game over screen due to the loss in this match:**
