@@ -1,0 +1,53 @@
+Resources/anminations/splash.txt  
+- details for splash and explosions for the animation upon application opening  
+Resources/anminations/startup.txt  
+- details for the SwinGame splash animation  
+Resources/bundles/FileDialog.txt   
+- details for 
+Resources/bundles/splash.txt
+- details for 
+Resources/fonts/arial.ttf
+Resources/fonts/cour.ttf
+Resources/fonts/ffaccess.ttf
+Resources/fonts/maven_pro_regular.ttf
+Resources/images/FileDialog_Active.png
+Resources/images/FileDialog_Background.png
+Resources/images/FileDialog_Inactive.png
+Resources/images/FileDialog_Scroll.png
+Resources/images/FileDialog_ScrollSmall.png
+Resources/images/SplashBack.png
+Resources/images/SwinGameAni.jpg
+Resources/images/SwinGameAni.png
+Resources/images/Swinburne.jpg
+Resources/images/deploy.jpg
+Resources/images/deploy_button_hl.png
+Resources/images/deploy_dir_button_horiz.png
+Resources/images/deploy_dir_button_vert.png
+Resources/images/deploy_play_button.png
+Resources/images/deploy_randomize_button.png
+Resources/images/discover.jpg
+Resources/images/explosion.png
+Resources/images/fdFile.png
+Resources/images/fdFolder.png
+Resources/images/loader_empty.png
+Resources/images/loader_full.png
+Resources/images/main_page.jpg
+Resources/images/ship_deploy_horiz_1.png
+Resources/images/ship_deploy_horiz_2.png
+Resources/images/ship_deploy_horiz_3.png
+Resources/images/ship_deploy_horiz_4.png
+Resources/images/ship_deploy_horiz_5.png
+Resources/images/ship_deploy_vert_1.png
+Resources/images/ship_deploy_vert_2.png
+Resources/images/ship_deploy_vert_3.png
+Resources/images/ship_deploy_vert_4.png
+Resources/images/ship_deploy_vert_5.png
+Resources/images/splash.png
+Resources/panels/FileDialog.txt
+Resources/sounds/SwinGameStart.ogg
+Resources/sounds/SwinGameStart.wav
+Resources/sounds/error.wav
+Resources/sounds/hit.wav
+Resources/SwinGame.icns
+Resources/SwinGame.ico
+Resources/highscores.txt
