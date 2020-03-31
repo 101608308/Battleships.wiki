@@ -1,0 +1,75 @@
+ 
+Details for splash and explosions for the animation upon application opening  
+- Resources/anminations/splash.txt 
+Details for the SwinGame splash animation  
+- Resources/anminations/startup.txt  
+Directory for files and folders, also includes text for dialog, and dialog error sounds
+- Resources/bundles/FileDialog.txt   
+Loads all the resources used by splash screen
+- Resources/bundles/splash.txt
+Fonts used for SwinGame 
+- Resources/fonts/arial.ttf  
+- Resources/fonts/cour.ttf  
+- Resources/fonts/ffaccess.ttf  
+- Resources/fonts/maven_pro_regular.ttf  
+Images used for SwinGame 
+- Resources/images/FileDialog_Active.png  
+- Resources/images/FileDialog_Background.png  
+- Resources/images/FileDialog_Inactive.png  
+- Resources/images/FileDialog_Scroll.png  
+- Resources/images/FileDialog_ScrollSmall.png  
+- Resources/images/SplashBack.png  
+- Resources/images/SwinGameAni.jpg  
+- Resources/images/SwinGameAni.png  
+- Resources/images/Swinburne.jpg  
+Images used for the Battleship Game
+- deployment/ ship selection screen
+  - Resources/images/deploy.jpg  
+- deployment/ ship selection button 
+  - Resources/images/deploy_button_hl.png  
+
+- ship placement buttons 
+  - Resources/images/deploy_dir_button_horiz.png  
+  - Resources/images/deploy_dir_button_vert.png  
+- start/ play button 
+  - Resources/images/deploy_play_button.png  
+- randomise button
+  - Resources/images/deploy_randomize_button.png  
+- discover screen 
+  - Resources/images/discover.jpg  
+- explosion sprites
+  - Resources/images/explosion.png  
+- folder icons 
+  - Resources/images/fdFile.png  
+  - Resources/images/fdFolder.png  
+- loader bar at empty and full stages 
+  - Resources/images/loader_empty.png  
+  - Resources/images/loader_full.png  
+- loading page or main page 
+  - Resources/images/main_page.jpg  
+- Various Ships at vertical and horizontal orientations 
+  - Resources/images/ship_deploy_horiz_1.png  
+  - Resources/images/ship_deploy_horiz_2.png  
+  - Resources/images/ship_deploy_horiz_3.png  
+  - Resources/images/ship_deploy_horiz_4.png  
+  - Resources/images/ship_deploy_horiz_5.png  
+  - Resources/images/ship_deploy_vert_1.png  
+  - Resources/images/ship_deploy_vert_2.png  
+  - Resources/images/ship_deploy_vert_3.png  
+  - Resources/images/ship_deploy_vert_4.png  
+  - Resources/images/ship_deploy_vert_5.png  
+- splash images, when shots are missed
+  - Resources/images/splash.png  
+Details regarding placement/ colours of panels, found in the game
+- Resources/panels/FileDialog.txt
+Sound files used for SwinGame   
+- Resources/sounds/SwinGameStart.ogg  
+- Resources/sounds/SwinGameStart.wav
+Sound files used for Battleships  
+- Resources/sounds/error.wav  
+- Resources/sounds/hit.wav  
+Icons used for SwinGame
+- Resources/SwinGame.icns  
+- Resources/SwinGame.ico
+Data regarding high scores  
+- Resources/highscores.txt  
