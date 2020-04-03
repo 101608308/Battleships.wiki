@@ -1,14 +1,17 @@
 ***
 ## Before Gameplay
-***
-## Gameplay Setup
-***
-## Game Running
-***
-## Gameplay End
-***
 
 ***
+## Gameplay Setup
+
+***
+## Game Running
+
+***
+## Gameplay End
+
+***
+
 ***
 ## **Week 3 Wiki Task "Previous Version"**
 
