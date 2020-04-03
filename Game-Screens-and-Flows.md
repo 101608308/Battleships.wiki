@@ -1,16 +1,28 @@
 ***
 ## Before Gameplay
+A splash screen is loaded with the game title and consists of options such as play, game difficulty setup, and scores as displayed below.
 ![1](https://user-images.githubusercontent.com/62002089/78380906-51b3f280-7620-11ea-822b-cce335ced349.PNG)
+
+* Play: Option allows user to start a new game, and transitions to a screen with ship options and ocean grid to able to place ships.
+* Setup: Option provides the user with three levels easy, medium and hard that the user can set for the AI(opponent).
+* Scores: Option displays a list of high scores that were achieved the player.
+* Quit: Option allows user to terminate the program.
+
 
 ***
 ## Gameplay Setup
+Gameplay screen consists of a grid that initially allows the user to position ships strategically. Also consists of arrow keys to help position ships and random shuffle button.
+![3](https://user-images.githubusercontent.com/62002089/78380976-6b553a00-7620-11ea-9054-5f74094494ea.PNG)
 
 ***
 ## Game Running
+Once ships are set, the player is then able to use the ocean grid to select coordinates to attack enemy ships before their fleet is completely attacked. 
+![4](https://user-images.githubusercontent.com/62002089/78380980-6d1efd80-7620-11ea-8c4e-4d750709ade3.PNG)
 
 ***
 ## Gameplay End
-
+When the game ends, the player is provided with opportunity to enter a name to register their high score in the list of the game.
+![5](https://user-images.githubusercontent.com/62002089/78380992-70b28480-7620-11ea-963f-df14d6fa5c4a.PNG)
 ***
 
 ***
