@@ -1,3 +1,16 @@
+***
+# Before Gameplay
+***
+# Gameplay Setup
+***
+# Game Running
+***
+# Gameplay End
+***
+
+***
+***
+**Week 3 Wiki Task "Previous Version"**
 The Battleship(1987) video game based on the puzzle game(previous version) comprises of a various number of screens that help the user transition into different parts of the game. Despite having alternate versions of the game for various consoles, the version implied here is the Atari ST and Amiga Console version. Each of the transition screens including screenshots of gameplay encountered by the user is displayed and described below in this section of the wiki:
 
 **This is the introduction screen when the user loads up the game:**
@@ -41,3 +54,5 @@ The Battleship(1987) video game based on the puzzle game(previous version) compr
 
 **Final end game screen of ships used shown based on whichever player wins**
 ![](https://www.mobygames.com/images/shots/l/171210-battleship-atari-st-screenshot-sunk-ships-miraculously-return.png)
+
+***
