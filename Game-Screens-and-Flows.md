@@ -1,6 +1,6 @@
 ***
 ## Before Gameplay
-
+https://drive.google.com/open?id=1RT58qdds6VjvW4-x1AwZgVvdqKfdxCNW
 ***
 ## Gameplay Setup
 
