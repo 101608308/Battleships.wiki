@@ -10,7 +10,8 @@
 
 ***
 ***
-**Week 3 Wiki Task "Previous Version"**
+## **Week 3 Wiki Task "Previous Version"**
+
 The Battleship(1987) video game based on the puzzle game(previous version) comprises of a various number of screens that help the user transition into different parts of the game. Despite having alternate versions of the game for various consoles, the version implied here is the Atari ST and Amiga Console version. Each of the transition screens including screenshots of gameplay encountered by the user is displayed and described below in this section of the wiki:
 
 **This is the introduction screen when the user loads up the game:**
