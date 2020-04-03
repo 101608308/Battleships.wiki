@@ -1,6 +1,7 @@
 ***
 ## Before Gameplay
-https://drive.google.com/open?id=1RT58qdds6VjvW4-x1AwZgVvdqKfdxCNW
+![1](https://user-images.githubusercontent.com/62002089/78380906-51b3f280-7620-11ea-822b-cce335ced349.PNG)
+
 ***
 ## Gameplay Setup
 
