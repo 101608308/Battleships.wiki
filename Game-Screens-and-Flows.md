@@ -1,11 +1,11 @@
 ***
-# Before Gameplay
+## Before Gameplay
 ***
-# Gameplay Setup
+## Gameplay Setup
 ***
-# Game Running
+## Game Running
 ***
-# Gameplay End
+## Gameplay End
 ***
 
 ***
