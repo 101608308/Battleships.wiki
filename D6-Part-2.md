@@ -1,6 +1,6 @@
 # Goshen's section of lists of files
 
-## **/src folder**. This holds the source files of the game.
+ ### **/src folder**. This holds the source files of the game.
 
 - **DeploymentController.vb**  This controller controls the player's actions during the deployment phase
 - **DiscoveryController.vb** This handles input during the discovery phase of the game. (handles the battle phase)
@@ -11,6 +11,7 @@
 - **GameState.vb** This represents the state of the Battleships gameplay. This is used to control the actions and view displayed to the player.
 - **HighScoreController.vb** This controls displaying and collecting highscore data, and can save scores to a file.
 - **MenuController.vb** This handles the drawing and user interactions from the menus ingame.(main menu, game menu and settings)
+- **UtilityFunctions.vb** This includes utility methods for drawing and interacting with the Mouse.
 
 ### **/src/Model folder**. This contains all the models of everything you see in the game.
 - **AIHardPlayer.vb** The code for the Hard AI player.
@@ -19,13 +20,13 @@
 - **AIPlayer.vb** A type of player. Inherits from Player. This code simulates a human player's actions.
 - **AttackResult.vb** Gives the result after attack (miss/hit- what ship if applicable).
 - **BattleShipsGame.vb** This adds the two players to the game, ensuring that both players have all their ships deployed before starting. Also allows players to shoot and swap turns. It will also check if any players are destroyed.
-- **Direction.vb** 
-- **ISeaGrid.vb**
-- **Player.vb**
-- **ResultOfAttack.vb**
-- **SeaGrid.vb**
-- **SeaGridAdapter.vb**
-- **Ship.vb**
-- **ShipName.vb**
-- **Tile.vb**
-- **TileView.vb**
+- **Direction.vb** An enun that dictates the direction a ship can be oriented (left/right, up/down).
+- **ISeaGrid.vb** This interface defines the read only interface of a Grid. This allows each player to see and attack their opponent's grid.
+- **Player.vb** This class holds all the data and functions a player needs. (their own player grid, enemy grid etc.)
+- **ResultOfAttack.vb** An enum for the results of a shot. (hit, miss, destroy, already shot, destroyed all)
+- **SeaGrid.vb** This is the grid upon which the ships are deployed. It is viewable via the ISeaGrid interface as a read only grid. Used in conjunction with SeaGridAdapter to mask the position of ships.
+- **SeaGridAdapter.vb** This allows change in a sea grid view. It changes a sea tile into a ship tile when a ship resides over it.
+- **Ship.vb** This is a ship class. It has all details about itself. (name,size,num of hits taken, location) It can add and remove ship tiles, and can tell when its deployed/destroyed.
+- **ShipName.vb** The enum for all the ship names in the game.
+- **Tile.vb** This class tile knows its location on the grid, if it is a ship or not, and if it has been shot before
+- **TileView.vb** This is the enum for the values visible for a given tile. If it's a ship, sea, if it was attacked but missed, if theres a ship present, if a ship was hit.
