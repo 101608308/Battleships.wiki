@@ -11,7 +11,31 @@
 ### **/lib folder.** 
 - **cygpath** A program that converts Unix and Windows format paths, or output system path information. ie. Windows native filenames to Cygwin POSIX-style pathnames and vice versa
 - **/lib/godly folder**
- 
+  - **libSGSDK.dylib** This file is referenced during runtime in order to perform certain functions on an as-needed basis.
+- **/lib/mac folder**
+  - **libSGSDK.dylib** This file is referenced during runtime in order to perform certain functions on an as-needed basis.
+- **/lib/sdl13 folder**
+  - **libSGSDK.dylib** This file is referenced during runtime in order to perform certain functions on an as-needed basis.
+- **/lib/win folder ** This folder contains files which has sets of code and data for carrying out a particular activity in windows.
+  - **jpeg.dll**
+  - **libfreetype-6.dll
+  - **libogg-0.dll
+  - **libpng12-0.dll
+  - **libpng13.dll
+  - **libtiff-3.dll
+  - **libvorbis-0.dll
+  - **libvorbisfile-3.dll
+  - **
+  - **
+  - **
+  - **
+  - **
+  - **
+  - **
+  - **
+  - **
+
+
 
 
 
