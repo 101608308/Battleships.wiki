@@ -5,7 +5,13 @@
 - **clean.sh** This cleans the data files
 - **contributors.txt** This text file has names of contributors to the project
 - **out.log** This is the game's compiler
+- **run.sh** This detects the operating system and attempts to run the game accordingly
+- **README.md** This text file shows how to run the program
 
+### **/lib folder.** 
+- **cygpath** A program that converts Unix and Windows format paths, or output system path information. ie. Windows native filenames to Cygwin POSIX-style pathnames and vice versa
+- **/lib/godly folder**
+ 
 
 
 
