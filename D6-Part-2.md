@@ -1,6 +1,15 @@
 # Goshen's section of lists of files
 
- ### **/src folder**. This holds the source files of the game.
+ ### These files are within the **/battleships folder.** (which contains the /src and /resources folders)
+- **build.sh** This is the build script for Linux and macOS. This contains the logic that carries out the build steps.
+- **clean.sh** This cleans the data files
+-
+
+
+
+
+
+### **/src folder**. This holds the source files of the game.
 
 - **DeploymentController.vb**  This controller controls the player's actions during the deployment phase
 - **DiscoveryController.vb** This handles input during the discovery phase of the game. (handles the battle phase)
