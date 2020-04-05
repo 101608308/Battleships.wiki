@@ -18,29 +18,26 @@
   - **libSGSDK.dylib** This file is referenced during runtime in order to perform certain functions on an as-needed basis.
 - **/lib/win folder ** This folder contains files which has sets of code and data for carrying out a particular activity in windows.
   - **jpeg.dll**
-  - **libfreetype-6.dll
-  - **libogg-0.dll
-  - **libpng12-0.dll
-  - **libpng13.dll
-  - **libtiff-3.dll
-  - **libvorbis-0.dll
-  - **libvorbisfile-3.dll
-  - **
-  - **
-  - **
-  - **
-  - **
-  - **
-  - **
-  - **
-  - **
-
-
-
-
-
-
-
+  - **libfreetype-6.dll**
+  - **libogg-0.dll**
+  - **libpng12-0.dll**
+  - **libpng13.dll**
+  - **libtiff-3.dll**
+  - **libvorbis-0.dll**
+  - **libvorbisfile-3.dll**
+  - **mikmod.dll**
+  - **ogg.dll**
+  - **SDL_gfx.dll**
+  - **SDL_image.dll**
+  - **SDL_mixer.dll**
+  - **SDL_net.dll**
+  - **SDL_ttf.dll**
+  - **SDL.dll**
+  - **SGSDK.dll**
+  - **smpeg.dll**
+  - **swingame.rc** This has a SwinGame.ico inside
+  - **zlib1.dll**
+ 
 ### **/src folder**. This holds the source files of the game.
 
 - **DeploymentController.vb**  This controller controls the player's actions during the deployment phase
