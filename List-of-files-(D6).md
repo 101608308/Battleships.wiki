@@ -1,4 +1,3 @@
-# Goshen's section of lists of files
 
  ### These files are within the **/battleships folder.** (which contains the /src and /resources folders)
 - **build.sh** This is the build script for Linux and macOS. This contains the logic that carries out the build steps.
