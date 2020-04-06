@@ -1,15 +1,12 @@
 
-**Because Battleships is an old game that was initially played on paper or board, the images and audio files really came in when Battleships transitioned into the Video Game culture.**
+**This page includes the assets found in the Battleship game files**
 
-As there are many iterations of the game,  the most common assets found in the game are:
+Visual assets:
 
-- Victory image
-- Carrier image
-- Battleship image
-- Destroyer image
-- Submarine image
-- Patrol Boat image
-- Defeat image
+- **resources/images/
+- **resources/images/
+- **resources/images/
+
 
 With the addition of video games, common audio file assets include:
 
