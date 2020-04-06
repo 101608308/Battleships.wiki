@@ -3,28 +3,60 @@
 
 Visual assets:
 
-- **resources/images/
-- **resources/images/
-- **resources/images/
+- **resources/images/deploy_button_hl.png**
+- **resources/images/deploy_dir_button_horiz.png**
+- **resources/images/deploy_dir_button_vert.png**
+- **resources/images/deploy_play_button.png**
+- **resources/images/deploy_randomize_button.png**
+- **resources/images/deploy.jpg**
+- **resources/images/discover.jpg**
+- **resources/images/explosion.png**
+- **resources/images/fdFile.png**
+- **resources/images/fdFolder.png**
+- **resources/images/FileDialog_Active.png**
+- **resources/images/FileDialog_Background.png**
+- **resources/images/FileDialog_Inactive.png**
+- **resources/images/FileDialog_Scroll.png**
+- **resources/images/FileDialog_ScrollSmall.png**
+- **resources/images/loader_empty.png**
+- **resources/images/loader_full.png**
+- **resources/images/main_page.jpg**
+
+***
 
 
-With the addition of video games, common audio file assets include:
+This is the graphics for the ships
+- **resources/images/ship_deploy_horiz_1.png**
+- **resources/images/ship_deploy_horiz_2.png**
+- **resources/images/ship_deploy_horiz_3.png**
+- **resources/images/ship_deploy_horiz_4.png**
+- **resources/images/ship_deploy_horiz_5.png**
+- **resources/images/ship_deploy_vert_1.png**
+- **resources/images/ship_deploy_vert_2.png**
+- **resources/images/ship_deploy_vert_3.png**
+- **resources/images/ship_deploy_vert_4.png**
+- **resources/images/ship_deploy_vert_5.png**
 
-- startup sfx
-- missile launch sfx
-- missile hitting water sfx
-- missing hitting ship sfx
-- ship destroyed sfx
-- victory sfx
-- defeat sfx
+***
 
-(sfx  =  sound effects)
+- **resources/images/splash.png**
+- **resources/images/SplashBack.png**
+- **resources/images/Swinburne.jpg**
+- **resources/images/SwinGameAni.jpg**
+- **resources/images/SwinGameAni.png**
+- **resources/SwinGame.icns**
+- **resources/SwinGame.ico**
+
+***
 
 
-note:
-_The Victory and Defeat sfx could vary pending on the aesthetic of the game that is being attempted to reach._
-_For example, victory could be the usual trumpet fanfare or something akin to applause._
-
-_Defeat could be the chromatic cascade of a trombone or a similar brass instrument- or even a voice line exclaiming frustration._
-
-_These would only be necessary for a video game version of Battleship._
+The game files also include the following sound assets:
+- **resources/sounds/error.wav**
+- **resources/sounds/hit.wav**
+- **resources/sounds/horrordrone.mp3**
+- **resources/sounds/lose.wav**
+- **resources/sounds/sink.wav**
+- **resources/sounds/SwinGameStart.ogg**
+- **resources/sounds/SwinGameStart.wav**
+- **resources/sounds/watershot.wav**
+- **resources/sounds/winner.wav**
