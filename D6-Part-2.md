@@ -16,7 +16,7 @@
   - **libSGSDK.dylib** This file is referenced during runtime in order to perform certain functions on an as-needed basis.
 - **/lib/sdl13 folder**
   - **libSGSDK.dylib** This file is referenced during runtime in order to perform certain functions on an as-needed basis.
-- **/lib/win folder ** This folder contains files which has sets of code and data for carrying out a particular activity in windows.
+- **/lib/win folder** This folder contains files which has sets of code and data for carrying out a particular activity in windows.
   - **jpeg.dll**
   - **libfreetype-6.dll**
   - **libogg-0.dll**
