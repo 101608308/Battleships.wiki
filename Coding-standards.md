@@ -79,3 +79,14 @@ namespace Peoples.Utilities
 
 **7. Declaring Variables**
 Declare variables as close as possible to their use. Some languages work better when the variables are declared at the start of the function, but the C# compiler is not fussy. It’ll do the optimal thing no matter where the variable is placed. Put the variable close to its use so it has an easier time refactoring to the code. In fact, user IDE allows to highlight the section and right-click (or use Ctrl+.) to do some handy refactoring. If the variable is declared way up top, the refactoring will be overly complex or even downright impossible.
+
+**8. "Using" is essential**
+When you have a disposable type, there’s a great little construct built into the language: using. It calls Dispose when the program flow leaves the scope. Here’s an example:
+
+using(var connection = _connectionFactory.Get())
+using(var stream = connection.OpenStream())
+{
+    // use the connection and the stream
+}
+This example takes a little explanation. For one thing, most people don’t know you can stack the using statements like this. Another thing is when the program flow exits the brackets for any reason both the connection and the stream will be disposed of.
+
